@@ -2,6 +2,7 @@
 
 A dated, append-only record of what was built, measured and decided. Newest entries go at the top. Phase checklists live in [PHASES.md](PHASES.md). This log records what actually happened.
 
+
 ## Entry template
 
 ```markdown
